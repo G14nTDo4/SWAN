@@ -51,7 +51,7 @@ model_profiles:
       enable_thinking: false
       cache_dir: "outputs/cache/vlm"
 
-# Select active vision-language encoder via CLI `--encoder plip|conch`
+# Select active encoder via CLI `--encoder <key>`
 default_encoder: "plip"
 
 encoders:
@@ -63,6 +63,26 @@ encoders:
     name: "conch"
     conch_root: "/path/to/CONCH"
     ckpt_path: "/path/to/CONCH/ckpt/pytorch_model.bin"
+    device: "cuda:0"
+  pathgen_clip_l:
+    name: "pathgen_clip_l"
+    ckpt_path: "/path/to/pathgenclip-vit-large-patch14"  # or "jamessyx/pathgenclip-vit-large-patch14-hf"
+    device: "cuda:0"
+  conch_v15:
+    name: "conch_v15"
+    titan_path: "/path/to/TITAN"  # or HuggingFace ID "MahmoodLab/TITAN"
+    device: "cuda:0"
+  gigapath:
+    name: "gigapath"
+    ckpt_path: "/path/to/prov-gigapath/pytorch_model.bin"  # null => load hf_hub:prov-gigapath/prov-gigapath
+    device: "cuda:0"
+  virchow:
+    name: "virchow"
+    ckpt_path: "/path/to/Virchow"  # null => load hf-hub:paige-ai/Virchow
+    device: "cuda:0"
+  virchow2:
+    name: "virchow2"
+    ckpt_path: "/path/to/Virchow2"  # null => load hf-hub:paige-ai/Virchow2
     device: "cuda:0"
 
 slide_env:

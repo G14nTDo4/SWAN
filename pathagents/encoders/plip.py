@@ -1,4 +1,4 @@
-"""PLIP vision-language encoder backed by local HuggingFace CLIP checkpoint."""
+"""HuggingFace CLIP vision-language encoders (PLIP, PathGen-CLIP-L, and generic HF CLIP)."""
 
 from __future__ import annotations
 
@@ -14,15 +14,17 @@ from transformers import CLIPModel, CLIPProcessor
 
 from pathagents.encoders.registry import BaseVisionEncoder, register_encoder
 
-
 DEFAULT_PLIP_CKPT = os.environ.get("PLIP_CKPT", "vinid/plip")
+DEFAULT_PATHGEN_CLIP_L_CKPT = os.environ.get(
+    "PATHGEN_CLIP_L_CKPT", "jamessyx/pathgenclip-vit-large-patch14-hf"
+)
 
 
-@register_encoder("plip")
-class PLIPEncoder(BaseVisionEncoder):
-    """Pathology Language-Image Pretraining (PLIP) encoder for image/text retrieval."""
+@register_encoder("hf_clip")
+class HFCLIPEncoder(BaseVisionEncoder):
+    """Generic HuggingFace CLIP vision-language encoder supporting image and text retrieval."""
 
-    name = "plip"
+    name = "hf_clip"
     embed_dim = 512
     supports_text = True
 
@@ -31,7 +33,7 @@ class PLIPEncoder(BaseVisionEncoder):
         self.device = device if torch.cuda.is_available() else "cpu"
         self.processor = CLIPProcessor.from_pretrained(ckpt_path)
         self.model = CLIPModel.from_pretrained(ckpt_path).to(self.device).eval()
-        self.embed_dim = int(getattr(self.model.config, "projection_dim", 512))
+        self.embed_dim = int(getattr(self.model.config, "projection_dim", self.embed_dim))
         self._lock = threading.Lock()
 
     @staticmethod
@@ -83,3 +85,27 @@ class PLIPEncoder(BaseVisionEncoder):
                 emb = F.normalize(emb.float(), dim=-1)
                 feats.append(emb.cpu().numpy())
         return np.concatenate(feats, axis=0).astype(np.float32)
+
+
+@register_encoder("plip")
+class PLIPEncoder(HFCLIPEncoder):
+    """Pathology Language-Image Pretraining (PLIP) vision-language encoder (512-dim)."""
+
+    name = "plip"
+    embed_dim = 512
+    supports_text = True
+
+    def __init__(self, ckpt_path: str = DEFAULT_PLIP_CKPT, device: str = "cuda:0"):
+        super().__init__(ckpt_path=ckpt_path, device=device)
+
+
+@register_encoder("pathgen_clip_l")
+class PathGenCLIPLargeEncoder(HFCLIPEncoder):
+    """PathGen-CLIP-L (ViT-L/14-336) pathology vision-language encoder (768-dim)."""
+
+    name = "pathgen_clip_l"
+    embed_dim = 768
+    supports_text = True
+
+    def __init__(self, ckpt_path: str = DEFAULT_PATHGEN_CLIP_L_CKPT, device: str = "cuda:0"):
+        super().__init__(ckpt_path=ckpt_path, device=device)

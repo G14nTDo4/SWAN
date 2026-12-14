@@ -18,10 +18,25 @@ A unified research and benchmarking framework for **training-free whole-slide im
 | `slidebank` | *SlideBank* | WACV 2027 | Optional (`plip`/`conch`) |
 | `bayespath` | *BayesPath* | [arXiv:2611.33935](https://arxiv.org/abs/2611.33935) | Yes (`plip`/`conch`) |
 
-## Supported Profiles & Encoders
+## Supported Model Profiles
 
 - **Model Profiles** (`--profile`, `configs/benchmark.yaml`): `qwen3_vl_4b` (`Qwen3-VL-4B-Instruct`), `pathor1_qwen3_14b` (`Patho-R1-7B` + `Qwen3-14B`), `qwen3_vl_32b` (`Qwen3-VL-32B-Instruct`).
-- **Encoders** (`--encoder`): `plip`, `conch`, `timm`.
+
+## Supported Encoders
+
+SWAN loads patch and vision-language encoders via `create_encoder` (`pathagents/encoders/`). Gated models on HuggingFace require access requests.
+
+| Patch Encoder | Modality | Dim | Args | Link | License |
+| :--- | :---: | :---: | :--- | :--- | :---: |
+| **PLIP** | Vision-Language | 512 | `--encoder plip` | [vinid/plip](https://huggingface.co/vinid/plip) | Research |
+| **CONCH** | Vision-Language | 512 | `--encoder conch` | [MahmoodLab/CONCH](https://huggingface.co/MahmoodLab/CONCH) | 🔒 [CC-BY-NC-ND-4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+| **PathGen-CLIP-L** | Vision-Language | 768 | `--encoder pathgen_clip_l` | [jamessyx/PathGen-CLIP-L](https://huggingface.co/jamessyx/pathgenclip-vit-large-patch14-hf) | [CC-BY-2.0](https://creativecommons.org/licenses/by/2.0/) |
+| **CONCHv1.5** | Vision | 768 | `--encoder conch_v15` | [MahmoodLab/TITAN](https://huggingface.co/MahmoodLab/TITAN) | 🔒 [CC-BY-NC-ND-4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+| **Prov-GigaPath** | Vision | 1536 | `--encoder gigapath` | [prov-gigapath/prov-gigapath](https://huggingface.co/prov-gigapath/prov-gigapath) | 🔒 [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| **Virchow** | Vision | 2560 | `--encoder virchow` | [paige-ai/Virchow](https://huggingface.co/paige-ai/Virchow) | 🔒 [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| **Virchow2** | Vision | 2560 | `--encoder virchow2` | [paige-ai/Virchow2](https://huggingface.co/paige-ai/Virchow2) | 🔒 [CC-BY-NC-ND-4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+| **HF CLIP** | Vision-Language | Custom | `create_encoder("hf_clip", ...)` | [transformers](https://huggingface.co/docs/transformers/model_doc/clip) | Model-specific |
+| **timm** | Vision | Custom | `create_encoder("timm", ...)` | [timm](https://github.com/huggingface/pytorch-image-models) | Model-specific |
 
 ## Installation
 

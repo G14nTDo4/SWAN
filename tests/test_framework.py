@@ -46,7 +46,17 @@ def test_registries():
         "giant",
         "bayespath",
     }
-    assert set(list_encoders()) >= {"plip", "conch", "timm"}
+    assert set(list_encoders()) >= {
+        "plip",
+        "conch",
+        "pathgen_clip_l",
+        "conch_v15",
+        "gigapath",
+        "virchow",
+        "virchow2",
+        "hf_clip",
+        "timm",
+    }
     assert "trident" not in list_encoders()
     assert set(list_wsi_readers()) >= {"openslide", "pyvips", "image"}
     assert "wsi_vqa" in list_datasets()
