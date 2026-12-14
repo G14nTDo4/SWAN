@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pathagents"
+version = "0.1.0"
+description = "SWAN (Standardized WSI Agent Nexus): Unified Training-Free Pathology Agent Framework"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "pillow",
+    "opencv-python",
+    "openslide-python",
+    "pyyaml",
+    "openai",
+    "torch",
+    "transformers",
+    "timm",
+    "scipy",
+    "scikit-learn",
+    "matplotlib",
+    "pandas",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+pyvips = ["pyvips"]
+vllm = ["vllm"]
+full = ["pyvips", "vllm"]
+
+[tool.setuptools.packages.find]
+include = ["pathagents*"]

@@ -1,0 +1,8 @@
+agent,num_samples,correct,accuracy,avg_steps,avg_rois,avg_images,avg_vlm_calls,avg_llm_calls,avg_total_tokens,avg_wall_time_sec
+baseline,30,12,40.0,1.0,1.0,1.0,1.0,0.0,1307.1,1.86
+pathagent,30,9,30.0,1.23,3.67,3.67,3.67,3.77,4838.6,12.15
+pathnavigate,30,11,36.67,1.2,3.6,3.6,3.6,1.2,3036.9,9.62
+beacon,30,11,36.67,1.03,3.3,3.3,3.3,3.33,4440.4,10.08
+slidebank,30,12,40.0,2.0,5.87,8.5,8.5,9.2,11378.7,42.64
+giant,30,11,36.67,3.2,3.2,3.2,3.2,0.0,5725.5,6.19
+bayespath,30,10,33.33,3.63,3.63,3.63,3.63,3.63,4461.8,13.36

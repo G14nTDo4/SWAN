@@ -1,0 +1,222 @@
+# Unified Benchmark Configuration for Training-Free Pathology Agents (7 Agents x Multi-Backbone)
+
+# Select active profile via CLI `--profile <name>` (default: qwen3_vl_32b)
+default_profile: "qwen3_vl_32b"
+
+model_profiles:
+  # 1. Unified 4-GPU strong VLM (GPUs 0-3, TP=4)
+  qwen3_vl_32b:
+    perceptor:
+      base_url: "http://127.0.0.1:8000/v1"
+      model: "Qwen3-VL-32B-Instruct"
+      api_key: "EMPTY"
+      temperature: 0.0
+      top_p: 1.0
+      max_tokens: 1024
+      enable_thinking: false
+      cache_dir: "outputs/cache/vlm"
+    executor: null  # null => reuse perceptor (unified single-VLM mode)
+
+  # 2. Single-GPU 24GB lightweight VLM (GPU 0, TP=1)
+  qwen3_vl_4b:
+    perceptor:
+      base_url: "http://127.0.0.1:8000/v1"
+      model: "Qwen3-VL-4B-Instruct"
+      api_key: "EMPTY"
+      temperature: 0.0
+      top_p: 1.0
+      max_tokens: 1024
+      enable_thinking: false
+      cache_dir: "outputs/cache/vlm"
+    executor: null
+
+  # 3. Decoupled Perceptor / Executor mode (Patho-R1-7B @ :8000 + Qwen3-14B @ :8001)
+  pathor1_qwen3_14b:
+    perceptor:
+      base_url: "http://127.0.0.1:8000/v1"
+      model: "Patho-R1-7B"
+      api_key: "EMPTY"
+      temperature: 0.0
+      top_p: 1.0
+      max_tokens: 768
+      enable_thinking: false
+      cache_dir: "outputs/cache/vlm"
+    executor:
+      base_url: "http://127.0.0.1:8001/v1"
+      model: "Qwen3-14B"
+      api_key: "EMPTY"
+      temperature: 0.0
+      top_p: 1.0
+      max_tokens: 1024
+      enable_thinking: false
+      cache_dir: "outputs/cache/vlm"
+
+# Select active vision-language encoder via CLI `--encoder plip|conch`
+default_encoder: "plip"
+
+encoders:
+  plip:
+    name: "plip"
+    ckpt_path: "/path/to/plip_ckpt"  # or HuggingFace ID "vinid/plip"
+    device: "cuda:0"
+  conch:
+    name: "conch"
+    conch_root: "/path/to/CONCH"
+    ckpt_path: "/path/to/CONCH/ckpt/pytorch_model.bin"
+    device: "cuda:0"
+
+slide_env:
+  cache_dir: "outputs/cache/slides"
+  wsi_backend: "auto"        # "auto" (PyVips -> OpenSlide) | "pyvips" | "openslide" | "image"
+  min_tissue_proportion: 0.15
+  read_workers: 8
+  remove_pen_marks: true
+  seg_thumb_dim: 1024
+
+dataset:
+  loader: "wsi_vqa"
+  name: "wsi_vqa_mini30"
+  questions_file: "configs/datasets/wsi_vqa_mini30.json"
+  slide_dir: "/path/to/TCGA/slides"
+
+# Unified budget ensures fair cross-agent comparison (same VLM, same base mag, comparable patch budget)
+budgets:
+  unified:
+    baseline:
+      thumbnail_size: 1024
+      resize_mode: "letterbox"
+      max_tokens: 512
+
+    pathagent:
+      base_mag: 5.0
+      patch_size: 512
+      max_rounds: 3
+      initial_sample_ratio: 0.10
+      replenish_ratio: 0.05
+      patches_per_round: 3
+      perceptor_image_size: 512
+
+    pathnavigate:
+      base_mag: 5.0
+      patch_size: 512
+      vlm_magnification: 20.0
+      query_alpha: 0.5
+      surprise_candidates: 12
+      max_reflection_rounds: 2
+      patches_per_round: 3
+      perceptor_image_size: 512
+      yaad_lr: 0.05
+      yaad_warmup: 50
+      seed: 42
+
+    beacon:
+      base_mag: 5.0
+      patch_size: 512
+      plip_top_k: 24
+      patches_per_round: 3
+      max_rounds: 3
+      belief_temperature: 0.07
+      perceptor_image_size: 512
+
+    slidebank:
+      base_mag: 5.0
+      patch_size: 512
+      num_anchors: 4
+      top_n_concepts: 3
+      top_m_anchors: 3
+      qc_min_confidence: 0.35
+      lambda_global: 0.2
+      lambda_anchor: 0.4
+      lambda_patch: 0.4
+      perceptor_image_size: 512
+
+    giant:
+      max_steps: 4
+      thumbnail_size: 1024
+      crop_size: 512
+      num_guides: 4
+      min_crops_before_answer: 1
+      enable_conch: false
+
+    bayespath:
+      base_mag: 5.0
+      patch_size: 512
+      look_mag: 20.0
+      max_steps: 4
+      conf_threshold: 0.82
+      defer_entropy_ratio: 0.85
+      corr_discount_gamma: 0.7
+      bias_beta: 0.5
+      confusion_alpha: 0.15
+      prior_temperature: 0.08
+      perceptor_image_size: 512
+
+  paper_default:
+    baseline:
+      thumbnail_size: 1024
+      resize_mode: "letterbox"
+      max_tokens: 512
+
+    pathagent:
+      base_mag: 5.0
+      patch_size: 512
+      max_rounds: 5
+      initial_sample_ratio: 0.10
+      replenish_ratio: 0.05
+      patches_per_round: 5
+      perceptor_image_size: 512
+
+    pathnavigate:
+      base_mag: 5.0
+      patch_size: 512
+      vlm_magnification: 20.0
+      query_alpha: 0.5
+      surprise_candidates: 20
+      max_reflection_rounds: 3
+      patches_per_round: 4
+      perceptor_image_size: 512
+      yaad_lr: 0.05
+      yaad_warmup: 100
+      seed: 42
+
+    beacon:
+      base_mag: 5.0
+      patch_size: 512
+      plip_top_k: 40
+      patches_per_round: 5
+      max_rounds: 5
+      belief_temperature: 0.07
+      perceptor_image_size: 512
+
+    slidebank:
+      base_mag: 5.0
+      patch_size: 512
+      num_anchors: 6
+      top_n_concepts: 3
+      top_m_anchors: 4
+      qc_min_confidence: 0.35
+      lambda_global: 0.2
+      lambda_anchor: 0.4
+      lambda_patch: 0.4
+      perceptor_image_size: 512
+
+    giant:
+      max_steps: 6
+      thumbnail_size: 1024
+      crop_size: 512
+      num_guides: 4
+      min_crops_before_answer: 2
+      enable_conch: true
+
+    bayespath:
+      base_mag: 5.0
+      patch_size: 512
+      look_mag: 20.0
+      max_steps: 6
+      conf_threshold: 0.85
+      defer_entropy_ratio: 0.85
+      corr_discount_gamma: 0.7
+      bias_beta: 0.5
+      confusion_alpha: 0.15
+      prior_temperature: 0.08
+      perceptor_image_size: 512

@@ -1,0 +1,540 @@
+[
+  {
+    "sample_id": "TCGA-E2-A15E_0267_ed38441a",
+    "slide_id": "TCGA-E2-A15E-06Z-00-DX1.D394A007-91A2-4445-9B4A-1629EE684A51",
+    "question": "what is the grade of the invasive ductal carcinoma in the breast?",
+    "choices": [
+      "grade 3",
+      "grade 2",
+      "grade 1",
+      "grade 4"
+    ],
+    "ground_truth": "grade 3",
+    "question_type": "morphology",
+    "metadata": {
+      "patient_id": "TCGA-E2-A15E",
+      "source_index": 267
+    },
+    "slide_filename": "TCGA-E2-A15E-06Z-00-DX1.D394A007-91A2-4445-9B4A-1629EE684A51.svs"
+  },
+  {
+    "sample_id": "TCGA-E2-A105_0226_a103fc71",
+    "slide_id": "TCGA-E2-A105-01Z-00-DX1.192813F9-2D7B-40C7-88D9-BFA939D43FEE",
+    "question": "what size was the stellate mass found in the breast?",
+    "choices": [
+      "1.0 cm",
+      "1.1 cm",
+      "1.5 cm",
+      "2.0 cm"
+    ],
+    "ground_truth": "1.1 cm",
+    "question_type": "clinical",
+    "metadata": {
+      "patient_id": "TCGA-E2-A105",
+      "source_index": 226
+    },
+    "slide_filename": "TCGA-E2-A105-01Z-00-DX1.192813F9-2D7B-40C7-88D9-BFA939D43FEE.svs"
+  },
+  {
+    "sample_id": "TCGA-AQ-A54N_0598_8f6c84a8",
+    "slide_id": "TCGA-AQ-A54N-01Z-00-DX1.E53271E9-AFD2-4071-9B1E-CD05F63B8136",
+    "question": "were any microcalcifications identified?",
+    "choices": [
+      "yes",
+      "no",
+      "not mentioned",
+      "unclear"
+    ],
+    "ground_truth": "no",
+    "question_type": "other",
+    "metadata": {
+      "patient_id": "TCGA-AQ-A54N",
+      "source_index": 598
+    },
+    "slide_filename": "TCGA-AQ-A54N-01Z-00-DX1.E53271E9-AFD2-4071-9B1E-CD05F63B8136.svs"
+  },
+  {
+    "sample_id": "TCGA-D8-A1JK_0442_8ab54ce1",
+    "slide_id": "TCGA-D8-A1JK-01Z-00-DX1.3190C919-A403-460D-9F6C-D2AB5FD3FD05",
+    "question": "what is the tumor grade of the breast?",
+    "choices": [
+      "nhg1",
+      "nhg2",
+      "nhg3",
+      "nhg4"
+    ],
+    "ground_truth": "nhg3",
+    "question_type": "morphology",
+    "metadata": {
+      "patient_id": "TCGA-D8-A1JK",
+      "source_index": 442
+    },
+    "slide_filename": "TCGA-D8-A1JK-01Z-00-DX1.3190C919-A403-460D-9F6C-D2AB5FD3FD05.svs"
+  },
+  {
+    "sample_id": "TCGA-B6-A0RO_0321_61b58f7c",
+    "slide_id": "TCGA-B6-A0RO-01Z-00-DX1.3ADBFF05-92CE-41B5-BD49-CB3CE5B74CC9",
+    "question": "what was the size of the mass in the medial portion of the specimen?",
+    "choices": [
+      "1.5 cm",
+      "2.5 cm",
+      "3.5 cm",
+      "4.5 cm"
+    ],
+    "ground_truth": "3.5 cm",
+    "question_type": "clinical",
+    "metadata": {
+      "patient_id": "TCGA-B6-A0RO",
+      "source_index": 321
+    },
+    "slide_filename": "TCGA-B6-A0RO-01Z-00-DX1.3ADBFF05-92CE-41B5-BD49-CB3CE5B74CC9.svs"
+  },
+  {
+    "sample_id": "TCGA-BH-A5IZ_0022_6ac8a1db",
+    "slide_id": "TCGA-BH-A5IZ-01Z-00-DX1.6C871030-82E1-463E-A67B-976A5F3DCDB2",
+    "question": "what is the nottingham score for the tumor?",
+    "choices": [
+      "9/9",
+      "22 cm",
+      "positive for estrogen receptors",
+      "negative for invasive carcinoma"
+    ],
+    "ground_truth": "negative for invasive carcinoma",
+    "question_type": "other",
+    "metadata": {
+      "patient_id": "TCGA-BH-A5IZ",
+      "source_index": 22
+    },
+    "slide_filename": "TCGA-BH-A5IZ-01Z-00-DX1.6C871030-82E1-463E-A67B-976A5F3DCDB2.svs"
+  },
+  {
+    "sample_id": "TCGA-A2-A0CK_0450_b1bdcd49",
+    "slide_id": "TCGA-A2-A0CK-01Z-00-DX1.C3226BD1-11B0-4034-946A-BAB42958CE85",
+    "question": "what was the pre-operative diagnosis?",
+    "choices": [
+      "malignancy",
+      "fibrous tissue",
+      "saa",
+      "lobular carcinoma in situ"
+    ],
+    "ground_truth": "fibrous tissue",
+    "question_type": "morphology",
+    "metadata": {
+      "patient_id": "TCGA-A2-A0CK",
+      "source_index": 450
+    },
+    "slide_filename": "TCGA-A2-A0CK-01Z-00-DX1.C3226BD1-11B0-4034-946A-BAB42958CE85.svs"
+  },
+  {
+    "sample_id": "TCGA-A8-A097_0651_84ed3bc1",
+    "slide_id": "TCGA-A8-A097-01Z-00-DX1.4D06990E-E759-40F0-9106-59408CF350E5",
+    "question": "what is the stage of the tumor?",
+    "choices": [
+      "stage t1",
+      "stage t2",
+      "stage t3",
+      "stage t4"
+    ],
+    "ground_truth": "stage t2",
+    "question_type": "clinical",
+    "metadata": {
+      "patient_id": "TCGA-A8-A097",
+      "source_index": 651
+    },
+    "slide_filename": "TCGA-A8-A097-01Z-00-DX1.4D06990E-E759-40F0-9106-59408CF350E5.svs"
+  },
+  {
+    "sample_id": "TCGA-A2-A0CZ_0587_49a0895b",
+    "slide_id": "TCGA-A2-A0CZ-01Z-00-DX1.A433A414-4F1B-4F99-8FD9-E64803F5E042",
+    "question": "was her-2 positive or negative by immunohistochemistry?",
+    "choices": [
+      "positive",
+      "negative",
+      "fish amplification",
+      "not mentioned"
+    ],
+    "ground_truth": "negative",
+    "question_type": "other",
+    "metadata": {
+      "patient_id": "TCGA-A2-A0CZ",
+      "source_index": 587
+    },
+    "slide_filename": "TCGA-A2-A0CZ-01Z-00-DX1.A433A414-4F1B-4F99-8FD9-E64803F5E042.svs"
+  },
+  {
+    "sample_id": "TCGA-LL-A5YP_0171_710d81e3",
+    "slide_id": "TCGA-LL-A5YP-01Z-00-DX1.ADA978DF-6625-4C4D-AE0C-F589B2BA4897",
+    "question": "what additional findings were noted apart from the carcinomas?",
+    "choices": [
+      "proliferative fibrocystic changes and neurofibromatosis",
+      "invasive lobular carcinoma and fibroadenoma",
+      "ductal carcinoma in situ (dcis) and mastitis",
+      "metastatic carcinoma and ductal hyperplasia"
+    ],
+    "ground_truth": "proliferative fibrocystic changes and neurofibromatosis",
+    "question_type": "morphology",
+    "metadata": {
+      "patient_id": "TCGA-LL-A5YP",
+      "source_index": 171
+    },
+    "slide_filename": "TCGA-LL-A5YP-01Z-00-DX1.ADA978DF-6625-4C4D-AE0C-F589B2BA4897.svs"
+  },
+  {
+    "sample_id": "TCGA-D8-A1JK_0441_e277699d",
+    "slide_id": "TCGA-D8-A1JK-01Z-00-DX1.3190C919-A403-460D-9F6C-D2AB5FD3FD05",
+    "question": "what was the reaction of the her2 protein test in the invasive cancerous cells?",
+    "choices": [
+      "positive reaction",
+      "negative reaction",
+      "inconclusive result",
+      "no her2 protein detected"
+    ],
+    "ground_truth": "negative reaction",
+    "question_type": "clinical",
+    "metadata": {
+      "patient_id": "TCGA-D8-A1JK",
+      "source_index": 441
+    },
+    "slide_filename": "TCGA-D8-A1JK-01Z-00-DX1.3190C919-A403-460D-9F6C-D2AB5FD3FD05.svs"
+  },
+  {
+    "sample_id": "TCGA-A2-A0T6_0340_d7f83336",
+    "slide_id": "TCGA-A2-A0T6-01Z-00-DX1.207A3883-5B41-40EB-95A1-D64C9610650B",
+    "question": "in which breast did the slide find a benign sentinel node?",
+    "choices": [
+      "right",
+      "left",
+      "both",
+      "neither"
+    ],
+    "ground_truth": "left",
+    "question_type": "other",
+    "metadata": {
+      "patient_id": "TCGA-A2-A0T6",
+      "source_index": 340
+    },
+    "slide_filename": "TCGA-A2-A0T6-01Z-00-DX1.207A3883-5B41-40EB-95A1-D64C9610650B.svs"
+  },
+  {
+    "sample_id": "TCGA-A2-A3XU_0668_f64a0d01",
+    "slide_id": "TCGA-A2-A3XU-01Z-00-DX1.174A92D4-50B2-4A59-AD31-D5EC5BBF2F65",
+    "question": "what was the size of the infiltrative ductal carcinoma?",
+    "choices": [
+      "2.5cm",
+      "4.6cm",
+      "3.2cm",
+      "5.1cm"
+    ],
+    "ground_truth": "4.6cm",
+    "question_type": "morphology",
+    "metadata": {
+      "patient_id": "TCGA-A2-A3XU",
+      "source_index": 668
+    },
+    "slide_filename": "TCGA-A2-A3XU-01Z-00-DX1.174A92D4-50B2-4A59-AD31-D5EC5BBF2F65.svs"
+  },
+  {
+    "sample_id": "TCGA-EW-A1P7_0093_251bc8a4",
+    "slide_id": "TCGA-EW-A1P7-01Z-00-DX1.97575C9F-C318-45A5-A4B7-1A902B93FA3F",
+    "question": "what were the results of the tumor margin assessment?",
+    "choices": [
+      "positive",
+      "negative",
+      "inconclusive",
+      "not mentioned"
+    ],
+    "ground_truth": "negative",
+    "question_type": "clinical",
+    "metadata": {
+      "patient_id": "TCGA-EW-A1P7",
+      "source_index": 93
+    },
+    "slide_filename": "TCGA-EW-A1P7-01Z-00-DX1.97575C9F-C318-45A5-A4B7-1A902B93FA3F.svs"
+  },
+  {
+    "sample_id": "TCGA-AN-A0XS_0359_884f5511",
+    "slide_id": "TCGA-AN-A0XS-01Z-00-DX1.B4D4B73E-2912-4B2E-B18A-FBC35F8160D3",
+    "question": "has any treatment been administered yet?",
+    "choices": [
+      "yes",
+      "no"
+    ],
+    "ground_truth": "no",
+    "question_type": "other",
+    "metadata": {
+      "patient_id": "TCGA-AN-A0XS",
+      "source_index": 359
+    },
+    "slide_filename": "TCGA-AN-A0XS-01Z-00-DX1.B4D4B73E-2912-4B2E-B18A-FBC35F8160D3.svs"
+  },
+  {
+    "sample_id": "TCGA-AQ-A54N_0595_4cbe928f",
+    "slide_id": "TCGA-AQ-A54N-01Z-00-DX1.E53271E9-AFD2-4071-9B1E-CD05F63B8136",
+    "question": "was lymphovascular invasion present?",
+    "choices": [
+      "yes",
+      "no",
+      "not mentioned",
+      "unclear"
+    ],
+    "ground_truth": "no",
+    "question_type": "morphology",
+    "metadata": {
+      "patient_id": "TCGA-AQ-A54N",
+      "source_index": 595
+    },
+    "slide_filename": "TCGA-AQ-A54N-01Z-00-DX1.E53271E9-AFD2-4071-9B1E-CD05F63B8136.svs"
+  },
+  {
+    "sample_id": "TCGA-C8-A3M7_0192_5a888a06",
+    "slide_id": "TCGA-C8-A3M7-01Z-00-DX1.846C75F1-2E7E-44F7-B21F-C246141558FA",
+    "question": "is there any information about the presence of distant metastasis?",
+    "choices": [
+      "yes",
+      "no",
+      "partially mentioned",
+      "not specified"
+    ],
+    "ground_truth": "no",
+    "question_type": "clinical",
+    "metadata": {
+      "patient_id": "TCGA-C8-A3M7",
+      "source_index": 192
+    },
+    "slide_filename": "TCGA-C8-A3M7-01Z-00-DX1.846C75F1-2E7E-44F7-B21F-C246141558FA.svs"
+  },
+  {
+    "sample_id": "TCGA-C8-A1HJ_0539_ce221dda",
+    "slide_id": "TCGA-C8-A1HJ-01Z-00-DX1.745159F1-85E7-4CC0-B088-E1CA91916FB8",
+    "question": "what is the performance scale of the patient?",
+    "choices": [
+      "symptomatic, in bed less than 50% of the day",
+      "breast tumor",
+      "lump in the breast",
+      "pain"
+    ],
+    "ground_truth": "pain",
+    "question_type": "other",
+    "metadata": {
+      "patient_id": "TCGA-C8-A1HJ",
+      "source_index": 539
+    },
+    "slide_filename": "TCGA-C8-A1HJ-01Z-00-DX1.745159F1-85E7-4CC0-B088-E1CA91916FB8.svs"
+  },
+  {
+    "sample_id": "TCGA-AN-A0XS_0360_d8471536",
+    "slide_id": "TCGA-AN-A0XS-01Z-00-DX1.B4D4B73E-2912-4B2E-B18A-FBC35F8160D3",
+    "question": "what type of carcinoma is the tumor?",
+    "choices": [
+      "infiltrative ductal carcinoma",
+      "squamous cell carcinoma",
+      "adenocarcinoma",
+      "neuroendocrine carcinoma"
+    ],
+    "ground_truth": "infiltrative ductal carcinoma",
+    "question_type": "morphology",
+    "metadata": {
+      "patient_id": "TCGA-AN-A0XS",
+      "source_index": 360
+    },
+    "slide_filename": "TCGA-AN-A0XS-01Z-00-DX1.B4D4B73E-2912-4B2E-B18A-FBC35F8160D3.svs"
+  },
+  {
+    "sample_id": "TCGA-OL-A5RX_0463_32efa933",
+    "slide_id": "TCGA-OL-A5RX-01Z-00-DX1.15A0D4F4-2744-4D44-8883-27FF83D9C824",
+    "question": "were the excisional biopsy margins free of tumor?",
+    "choices": [
+      "yes",
+      "no",
+      "not mentioned",
+      "inconclusive"
+    ],
+    "ground_truth": "yes",
+    "question_type": "clinical",
+    "metadata": {
+      "patient_id": "TCGA-OL-A5RX",
+      "source_index": 463
+    },
+    "slide_filename": "TCGA-OL-A5RX-01Z-00-DX1.15A0D4F4-2744-4D44-8883-27FF83D9C824.svs"
+  },
+  {
+    "sample_id": "TCGA-AO-A0J9_0432_3db232bb",
+    "slide_id": "TCGA-AO-A0J9-01Z-00-DX1.E37C342B-9B6A-4BEE-B064-A82C3579CC66",
+    "question": "which sections are included in the pathological slide?",
+    "choices": [
+      "nipple, nipple base, and skin defect",
+      "nipple base, skin defect, and upper inner quadrant",
+      "deep margin, lesion under the skin defect, and upper outer quadrant",
+      "posterior fibrotic area, deep margin, and intramammary lymph nodes"
+    ],
+    "ground_truth": "nipple base, skin defect, and upper inner quadrant",
+    "question_type": "other",
+    "metadata": {
+      "patient_id": "TCGA-AO-A0J9",
+      "source_index": 432
+    },
+    "slide_filename": "TCGA-AO-A0J9-01Z-00-DX1.E37C342B-9B6A-4BEE-B064-A82C3579CC66.svs"
+  },
+  {
+    "sample_id": "TCGA-BH-A0BV_0046_d26ed72e",
+    "slide_id": "TCGA-BH-A0BV-01Z-00-DX1.3C9CD4F7-A001-430D-AA8D-80CAD61C344E",
+    "question": "what is the nottingham score of the infiltrating ductal carcinoma?",
+    "choices": [
+      "7/9",
+      "5/9",
+      "9/9",
+      "6/9"
+    ],
+    "ground_truth": "7/9",
+    "question_type": "morphology",
+    "metadata": {
+      "patient_id": "TCGA-BH-A0BV",
+      "source_index": 46
+    },
+    "slide_filename": "TCGA-BH-A0BV-01Z-00-DX1.3C9CD4F7-A001-430D-AA8D-80CAD61C344E.svs"
+  },
+  {
+    "sample_id": "TCGA-A2-A3XY_0470_9c5aa38c",
+    "slide_id": "TCGA-A2-A3XY-01Z-00-DX1.E57FC9BF-411E-4028-AC10-8BCA5D0C8472",
+    "question": "what are the hormone receptors of the patient?",
+    "choices": [
+      "estrogen receptors positive, progesterone receptors negative",
+      "estrogen receptors negative, progesterone receptors positive",
+      "both estrogen and progesterone receptors positive",
+      "both estrogen and progesterone receptor negative"
+    ],
+    "ground_truth": "both estrogen and progesterone receptor negative",
+    "question_type": "clinical",
+    "metadata": {
+      "patient_id": "TCGA-A2-A3XY",
+      "source_index": 470
+    },
+    "slide_filename": "TCGA-A2-A3XY-01Z-00-DX1.E57FC9BF-411E-4028-AC10-8BCA5D0C8472.svs"
+  },
+  {
+    "sample_id": "TCGA-A2-A0T6_0342_4bfd6118",
+    "slide_id": "TCGA-A2-A0T6-01Z-00-DX1.207A3883-5B41-40EB-95A1-D64C9610650B",
+    "question": "what was found in the breast?",
+    "choices": [
+      "benign sentinel node",
+      "invasive breast cancer",
+      "both a and b",
+      "neither a nor b"
+    ],
+    "ground_truth": "invasive breast cancer",
+    "question_type": "other",
+    "metadata": {
+      "patient_id": "TCGA-A2-A0T6",
+      "source_index": 342
+    },
+    "slide_filename": "TCGA-A2-A0T6-01Z-00-DX1.207A3883-5B41-40EB-95A1-D64C9610650B.svs"
+  },
+  {
+    "sample_id": "TCGA-A2-A0EM_0639_f384f4b8",
+    "slide_id": "TCGA-A2-A0EM-01Z-00-DX1.305CF011-7451-4880-9A5D-AB4432CF53A5",
+    "question": "what is the size of the infiltrative ductal carcinoma?",
+    "choices": [
+      "1mm,",
+      "1cm,",
+      "1dm,",
+      "1m"
+    ],
+    "ground_truth": "1cm,",
+    "question_type": "morphology",
+    "metadata": {
+      "patient_id": "TCGA-A2-A0EM",
+      "source_index": 639
+    },
+    "slide_filename": "TCGA-A2-A0EM-01Z-00-DX1.305CF011-7451-4880-9A5D-AB4432CF53A5.svs"
+  },
+  {
+    "sample_id": "TCGA-BH-A202_0059_d28b659d",
+    "slide_id": "TCGA-BH-A202-01Z-00-DX1.8CECDB74-5E6F-4CE8-B52C-A89E574F38FB",
+    "question": "what was the pathologic stage?",
+    "choices": [
+      "pt4an0mx",
+      "negative",
+      "positive",
+      "in situ component"
+    ],
+    "ground_truth": "pt4an0mx",
+    "question_type": "clinical",
+    "metadata": {
+      "patient_id": "TCGA-BH-A202",
+      "source_index": 59
+    },
+    "slide_filename": "TCGA-BH-A202-01Z-00-DX1.8CECDB74-5E6F-4CE8-B52C-A89E574F38FB.svs"
+  },
+  {
+    "sample_id": "TCGA-AC-A2FF_0130_87396da5",
+    "slide_id": "TCGA-AC-A2FF-01Z-00-DX1.012DAC86-E05C-44FA-81C2-FE4C754F409C",
+    "question": "what does the surgical slide provide information on?",
+    "choices": [
+      "patient demographics",
+      "treatment plan",
+      "tumor size and characteristics",
+      "prognosis"
+    ],
+    "ground_truth": "tumor size and characteristics",
+    "question_type": "other",
+    "metadata": {
+      "patient_id": "TCGA-AC-A2FF",
+      "source_index": 130
+    },
+    "slide_filename": "TCGA-AC-A2FF-01Z-00-DX1.012DAC86-E05C-44FA-81C2-FE4C754F409C.svs"
+  },
+  {
+    "sample_id": "TCGA-B6-A0WV_0278_05bc7910",
+    "slide_id": "TCGA-B6-A0WV-01Z-00-DX1.A8B9E114-A8CF-4389-B47C-2E1B842F7FF9",
+    "question": "is there any vascular invasion identified in the biopsied sample?",
+    "choices": [
+      "yes",
+      "no",
+      "not mentioned",
+      "not applicable"
+    ],
+    "ground_truth": "yes",
+    "question_type": "morphology",
+    "metadata": {
+      "patient_id": "TCGA-B6-A0WV",
+      "source_index": 278
+    },
+    "slide_filename": "TCGA-B6-A0WV-01Z-00-DX1.A8B9E114-A8CF-4389-B47C-2E1B842F7FF9.svs"
+  },
+  {
+    "sample_id": "TCGA-D8-A27M_0478_7de41e6a",
+    "slide_id": "TCGA-D8-A27M-01Z-00-DX1.3020D223-2400-4A2D-8BFE-08A5B78FE13B",
+    "question": "what is the size of the tumor?",
+    "choices": [
+      "1.5 x 0.8 x 1.2 cm",
+      "3.2 x 1.6 x 2.4 cm",
+      "2.6 x 1.2 x 1.8 cm",
+      "2.0 x 1.0 x 1.5 cm"
+    ],
+    "ground_truth": "2.6 x 1.2 x 1.8 cm",
+    "question_type": "clinical",
+    "metadata": {
+      "patient_id": "TCGA-D8-A27M",
+      "source_index": 478
+    },
+    "slide_filename": "TCGA-D8-A27M-01Z-00-DX1.3020D223-2400-4A2D-8BFE-08A5B78FE13B.svs"
+  },
+  {
+    "sample_id": "TCGA-A2-A1FW_0546_b69ca1ce",
+    "slide_id": "TCGA-A2-A1FW-01Z-00-DX1.DC2BC5D7-E57B-444E-833F-9A1B6E11DE6D",
+    "question": "what surgical procedures did the patient undergo?",
+    "choices": [
+      "colonoscopy and biopsy",
+      "endoscopy and abdominal surgery",
+      "mastectomy and sentinel lymph node biopsy",
+      "hysterectomy and oophorectomy"
+    ],
+    "ground_truth": "mastectomy and sentinel lymph node biopsy",
+    "question_type": "other",
+    "metadata": {
+      "patient_id": "TCGA-A2-A1FW",
+      "source_index": 546
+    },
+    "slide_filename": "TCGA-A2-A1FW-01Z-00-DX1.DC2BC5D7-E57B-444E-833F-9A1B6E11DE6D.svs"
+  }
+]

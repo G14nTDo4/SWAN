@@ -1,0 +1,212 @@
+[
+  {
+    "agent": "baseline",
+    "num_samples": 30,
+    "correct": 13,
+    "accuracy": 43.33,
+    "avg_steps": 1.0,
+    "avg_rois": 1.0,
+    "avg_images": 1.0,
+    "avg_vlm_calls": 1.0,
+    "avg_llm_calls": 0.0,
+    "avg_total_tokens": 1697.6,
+    "avg_wall_time_sec": 3.9,
+    "by_qtype": {
+      "clinical": {
+        "n": 10,
+        "correct": 6,
+        "accuracy": 60.0
+      },
+      "morphology": {
+        "n": 10,
+        "correct": 6,
+        "accuracy": 60.0
+      },
+      "other": {
+        "n": 10,
+        "correct": 1,
+        "accuracy": 10.0
+      }
+    }
+  },
+  {
+    "agent": "pathagent",
+    "num_samples": 30,
+    "correct": 16,
+    "accuracy": 53.33,
+    "avg_steps": 1.03,
+    "avg_rois": 3.1,
+    "avg_images": 3.1,
+    "avg_vlm_calls": 3.1,
+    "avg_llm_calls": 3.13,
+    "avg_total_tokens": 4389.3,
+    "avg_wall_time_sec": 17.18,
+    "by_qtype": {
+      "clinical": {
+        "n": 10,
+        "correct": 6,
+        "accuracy": 60.0
+      },
+      "morphology": {
+        "n": 10,
+        "correct": 7,
+        "accuracy": 70.0
+      },
+      "other": {
+        "n": 10,
+        "correct": 3,
+        "accuracy": 30.0
+      }
+    }
+  },
+  {
+    "agent": "pathnavigate",
+    "num_samples": 30,
+    "correct": 15,
+    "accuracy": 50.0,
+    "avg_steps": 1.1,
+    "avg_rois": 3.3,
+    "avg_images": 3.3,
+    "avg_vlm_calls": 3.3,
+    "avg_llm_calls": 1.1,
+    "avg_total_tokens": 3135.7,
+    "avg_wall_time_sec": 14.76,
+    "by_qtype": {
+      "clinical": {
+        "n": 10,
+        "correct": 5,
+        "accuracy": 50.0
+      },
+      "morphology": {
+        "n": 10,
+        "correct": 5,
+        "accuracy": 50.0
+      },
+      "other": {
+        "n": 10,
+        "correct": 5,
+        "accuracy": 50.0
+      }
+    }
+  },
+  {
+    "agent": "beacon",
+    "num_samples": 30,
+    "correct": 15,
+    "accuracy": 50.0,
+    "avg_steps": 1.1,
+    "avg_rois": 3.43,
+    "avg_images": 3.43,
+    "avg_vlm_calls": 3.43,
+    "avg_llm_calls": 3.43,
+    "avg_total_tokens": 5104.9,
+    "avg_wall_time_sec": 17.83,
+    "by_qtype": {
+      "clinical": {
+        "n": 10,
+        "correct": 5,
+        "accuracy": 50.0
+      },
+      "morphology": {
+        "n": 10,
+        "correct": 5,
+        "accuracy": 50.0
+      },
+      "other": {
+        "n": 10,
+        "correct": 5,
+        "accuracy": 50.0
+      }
+    }
+  },
+  {
+    "agent": "slidebank",
+    "num_samples": 30,
+    "correct": 13,
+    "accuracy": 43.33,
+    "avg_steps": 2.0,
+    "avg_rois": 6.0,
+    "avg_images": 10.53,
+    "avg_vlm_calls": 10.53,
+    "avg_llm_calls": 9.33,
+    "avg_total_tokens": 16096.3,
+    "avg_wall_time_sec": 81.16,
+    "by_qtype": {
+      "clinical": {
+        "n": 10,
+        "correct": 2,
+        "accuracy": 20.0
+      },
+      "morphology": {
+        "n": 10,
+        "correct": 8,
+        "accuracy": 80.0
+      },
+      "other": {
+        "n": 10,
+        "correct": 3,
+        "accuracy": 30.0
+      }
+    }
+  },
+  {
+    "agent": "giant",
+    "num_samples": 30,
+    "correct": 14,
+    "accuracy": 46.67,
+    "avg_steps": 1.73,
+    "avg_rois": 1.73,
+    "avg_images": 1.73,
+    "avg_vlm_calls": 1.73,
+    "avg_llm_calls": 5.5,
+    "avg_total_tokens": 12120.1,
+    "avg_wall_time_sec": 17.48,
+    "by_qtype": {
+      "clinical": {
+        "n": 10,
+        "correct": 4,
+        "accuracy": 40.0
+      },
+      "morphology": {
+        "n": 10,
+        "correct": 6,
+        "accuracy": 60.0
+      },
+      "other": {
+        "n": 10,
+        "correct": 4,
+        "accuracy": 40.0
+      }
+    }
+  },
+  {
+    "agent": "bayespath",
+    "num_samples": 30,
+    "correct": 16,
+    "accuracy": 53.33,
+    "avg_steps": 3.63,
+    "avg_rois": 3.63,
+    "avg_images": 3.63,
+    "avg_vlm_calls": 3.63,
+    "avg_llm_calls": 3.63,
+    "avg_total_tokens": 5027.5,
+    "avg_wall_time_sec": 33.81,
+    "by_qtype": {
+      "clinical": {
+        "n": 10,
+        "correct": 5,
+        "accuracy": 50.0
+      },
+      "morphology": {
+        "n": 10,
+        "correct": 5,
+        "accuracy": 50.0
+      },
+      "other": {
+        "n": 10,
+        "correct": 6,
+        "accuracy": 60.0
+      }
+    }
+  }
+]

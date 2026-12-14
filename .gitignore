@@ -1,0 +1,19 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Local caches, debug outputs, and per-run visualizations
+outputs/cache/
+outputs/single_debug*/
+outputs/runs/*/visualizations/
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
