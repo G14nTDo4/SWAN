@@ -78,27 +78,27 @@ python scripts/run_benchmark.py \
 
 ## Benchmark Results
 
-### 1. WSI I/O & Patching Throughput vs. TRIDENT (5 × 40x TCGA `.svs`, 8 threads)
+### 1. WSI I/O & Patching Throughput vs. TRIDENT (ms; 5 × 40x TCGA `.svs`, 8 threads)
 
-| Engine | Open+Thumb | Tissue Seg | 5x Grid | 20x Grid | 5x Read | 20x Rand(64) | **Total** | **Speedup** |
+| Engine | Open+Thumb | Seg | 5x Grid | 20x Grid | 5x Read | 20x (64) | **Total** | **Speedup** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| TRIDENT (OpenSlide+GeoPandas) | 722.5 ms | 44.2 ms | 146.4 ms | 6,433.9 ms | 2,408.9 ms | 1,090.3 ms | **10,846.1 ms** | 1.00× |
-| **OpenSlide Backend** (pooled+integral) | 575.8 ms | **27.8 ms** | 2.8 ms | **4.2 ms** | **2,033.5 ms** | 955.6 ms | **3,599.6 ms** | **3.01×** |
-| **PyVips Backend** (integral, default) | **332.1 ms** | 44.1 ms | **1.7 ms** | 4.9 ms | 2,096.0 ms | **557.3 ms** | **3,036.0 ms** | **3.57×** |
+| TRIDENT | 722.5 | 44.2 | 146.4 | 6,433.9 | 2,408.9 | 1,090.3 | **10,846.1** | 1.00× |
+| **SWAN (OpenSlide)** | 575.8 | **27.8** | 2.8 | **4.2** | **2,033.5** | 955.6 | **3,599.6** | **3.01×** |
+| **SWAN (PyVips)** | **332.1** | 44.1 | **1.7** | 4.9 | 2,096.0 | **557.3** | **3,036.0** | **3.57×** |
 
 ### 2. WSI-VQA Partial Subset Results (`Patho-R1-7B` + `Qwen3-14B` + `CONCH`)
 
 > Evaluated on the 30-question partial subset [wsi_vqa_mini30](configs/datasets/WSI_VQA_MINI30.md) (26 TCGA-BRCA slides, `seed=42`, `budget=unified`): **Morph** (10: diagnosis/subtype/grading/invasion), **Clin** (10: size/stage/margins/metastasis/biomarkers), **Other** (10: microcalcifications/procedures/report details). `baseline` runs single-pass 1024×1024 thumbnail inference with `Patho-R1-7B`.
 
-| Agent | Overall Acc (%) | Morph (%) | Clin (%) | Other (%) | Steps | Images | Tokens | Time (s) |
+| Agent | Acc (%) | Morph (%) | Clin (%) | Other (%) | Steps | Images | Tokens | Time (s) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `pathagent` | **53.33** (16/30) | 70.0 | **60.0** | 30.0 | 1.03 | 3.10 | 4,389.3 | 17.18 |
-| `bayespath` | **53.33** (16/30) | 50.0 | 50.0 | **60.0** | 3.63 | 3.63 | 5,027.5 | 33.81 |
-| `pathnavigate` | 50.00 (15/30) | 50.0 | 50.0 | 50.0 | 1.10 | 3.30 | 3,135.7 | 14.76 |
-| `beacon` | 50.00 (15/30) | 50.0 | 50.0 | 50.0 | 1.10 | 3.43 | 5,104.9 | 17.83 |
-| `giant` | 46.67 (14/30) | 60.0 | 40.0 | 40.0 | 1.73 | 1.73 | 12,120.1 | 17.48 |
-| `slidebank` | 43.33 (13/30) | **80.0** | 20.0 | 30.0 | 2.00 | 10.53 | 16,096.3 | 81.16 |
-| `baseline` | 43.33 (13/30) | 60.0 | **60.0** | 10.0 | 1.00 | 1.00 | 1,697.6 | 3.90 |
+| `pathagent` | **53.33** | 70.0 | **60.0** | 30.0 | 1.03 | 3.10 | 4,389.3 | 17.18 |
+| `bayespath` | **53.33** | 50.0 | 50.0 | **60.0** | 3.63 | 3.63 | 5,027.5 | 33.81 |
+| `pathnavigate` | 50.00 | 50.0 | 50.0 | 50.0 | 1.10 | 3.30 | 3,135.7 | 14.76 |
+| `beacon` | 50.00 | 50.0 | 50.0 | 50.0 | 1.10 | 3.43 | 5,104.9 | 17.83 |
+| `giant` | 46.67 | 60.0 | 40.0 | 40.0 | 1.73 | 1.73 | 12,120.1 | 17.48 |
+| `slidebank` | 43.33 | **80.0** | 20.0 | 30.0 | 2.00 | 10.53 | 16,096.3 | 81.16 |
+| `baseline` | 43.33 | 60.0 | **60.0** | 10.0 | 1.00 | 1.00 | 1,697.6 | 3.90 |
 
 ## Documentation
 
