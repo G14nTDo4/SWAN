@@ -47,15 +47,15 @@ SWAN overview: shared components feed six agents and a baseline, which produce c
 
 ## 🤖 Included Methods
 
-| Registry Name  | Method             | Core Idea                                     |                      Reference                       | Encoder  |
-| :------------- | :----------------- | :-------------------------------------------- | :--------------------------------------------------: | :------: |
-| `baseline`     | Thumbnail Baseline | Single pass over the slide thumbnail          |                          —                           |    No    |
-| `giant`        | *GIANT*            | Iterative cropping guided by the VLM          | [arXiv:2511.19652](https://arxiv.org/abs/2511.19652) | Optional |
-| `pathagent`    | *PathAgent*        | Navigate, perceive, then reflect and zoom     |                      ECCV 2026                       | Required |
-| `pathnavigate` | *PathNavigate*     | Surprise-guided scan, search, and readout     |                     NeurIPS 2026                     | Required |
-| `beacon`       | *BEACON*           | Picks patches by expected information gain    | [arXiv:2608.05757](https://arxiv.org/abs/2608.05757) | Required |
-| `slidebank`    | *SlideBank*        | Reusable hierarchical evidence bank per slide |                      WACV 2027                       | Optional |
-| `bayespath`    | *BayesPath*        | Reliability-aware Bayesian belief updates     | [arXiv:2611.33935](https://arxiv.org/abs/2611.33935) | Required |
+| Registry Name  | Method             | Core Idea                                     |                          Reference                           | Encoder  |
+| :------------- | :----------------- | :-------------------------------------------- | :----------------------------------------------------------: | :------: |
+| `baseline`     | Thumbnail Baseline | Single pass over the slide thumbnail          |                              —                               |    No    |
+| `giant`        | *GIANT*            | Iterative cropping guided by the VLM          |          [arXiv](https://arxiv.org/abs/2511.19652)           | Optional |
+| `pathagent`    | *PathAgent*        | Navigate, perceive, then reflect and zoom     |        [ECCV 2026](https://arxiv.org/abs/2511.17052)         | Required |
+| `pathnavigate` | *PathNavigate*     | Surprise-guided scan, search, and readout     |       [NeurIPS 2026](https://arxiv.org/abs/2605.23559)       | Required |
+| `beacon`       | *BEACON*           | Picks patches by expected information gain    |          [arXiv](https://arxiv.org/abs/2608.05757)           | Required |
+| `slidebank`    | *SlideBank*        | Reusable hierarchical evidence bank per slide |        [WACV 2027](https://arxiv.org/abs/2609.00342)         | Optional |
+| `bayespath`    | *BayesPath*        | Reliability-aware Bayesian belief updates     |          [arXiv](https://arxiv.org/abs/2611.33935)           | Required |
 
 > [!NOTE]
 > These are implementations within the SWAN framework, and results may differ from the original papers. If you use a method, please also cite its paper. Corrections from the original authors are very welcome!
