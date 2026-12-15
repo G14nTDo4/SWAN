@@ -221,6 +221,10 @@ If you find SWAN useful in your research, please consider citing:
 }
 ```
 
+## 🤝 Contact and Collaboration
+
+Interested in collaborating, or have ideas for extending SWAN? Please open an issue or submit a pull request, or contact Jingyun Chen(03chenjingyun@gmail.com) and Linghan Cai(ceilinghans@gmail.com).
+
 ## 📜 License
 
 SWAN is released under the [Apache License 2.0](LICENSE). Model and encoder weights keep their own licenses.
