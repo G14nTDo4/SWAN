@@ -28,9 +28,8 @@
 
 Pathology agents are hard to compare because each one ships with its own slide reader, encoder, VLM, and budget. **SWAN** (Python package: `pathagents`) runs them on the same whole-slide image (WSI) engine, encoders, and local vLLM backends.
 
-<p align="center">
-  <img src="docs/assets/swan_overview.svg" alt="SWAN overview: shared components feed six agents and a baseline, which produce comparable outputs" width="900" />
-</p>
+SWAN overview: shared components feed six agents and a baseline, which produce comparable outputs.
+
 
 
 ## ✨ Highlights
