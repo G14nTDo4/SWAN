@@ -120,6 +120,20 @@ python scripts/run_benchmark.py \
 - **Customization Guide**: [docs/CUSTOMIZATION_GUIDE.md](docs/CUSTOMIZATION_GUIDE.md) — recipes for custom Agents, Encoders, VLM/LLM profiles, Datasets, and WSI Readers.
 - **Benchmark Report**: [docs/PROJECT_REVIEW_REPORT.md](docs/PROJECT_REVIEW_REPORT.md) — full subset files and 4B / decoupled profile results.
 
+## Citation
+
+If you find SWAN useful in your research, please consider citing:
+
+```bibtex
+@inproceedings{chen2026pathagent,
+  title={Toward Interpretable Analysis of Whole-slide Pathology Images via Large Language Model-based Agentic Reasoning},
+  author={Jingyun Chen and Linghan Cai and Zhikang Wang and Yi Huang and Songhan Jiang and Shenjin Huang and Hongpeng Wang and Yongbing Zhang},
+  booktitle={European Conference on Computer Vision},
+  year={2026},
+  organization={Springer}
+}
+```
+
 ## License
 
 This project is licensed under the [Apache License 2.0](LICENSE).
