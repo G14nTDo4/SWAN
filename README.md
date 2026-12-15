@@ -58,7 +58,7 @@ SWAN overview: shared components feed six agents and a baseline, which produce c
 | `bayespath`    | *BayesPath*        | Reliability-aware Bayesian belief updates     |          [arXiv](https://arxiv.org/abs/2611.33935)           | Required |
 
 > [!NOTE]
-> These are implementations within the SWAN framework, and results may differ from the original papers. If you use a method, please also cite its paper. Corrections from the original authors are very welcome!
+> These are implementations within the SWAN framework, and results may differ from the original papers. If you use a method, please also cite its paper.
 
 ## 🧠 Model Profiles
 
